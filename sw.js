@@ -1,7 +1,7 @@
 // familiaMU — service worker.
 // Red primero (para que los cambios lleguen al instante) y caché solo como
 // respaldo sin conexión. Nunca guarda llamadas a Supabase ni a otros sitios.
-var CACHE = 'familiamu-v7';
+var CACHE = 'familiamu-v8';
 var BASICOS = [
   './',
   './index.html',
@@ -35,7 +35,10 @@ self.addEventListener('activate', function (e) {
 
 self.addEventListener('fetch', function (e) {
   var req = e.request;
-  if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
+  var url = new URL(req.url);
+  if (req.method !== 'GET' || url.origin !== self.location.origin) return;
+  // La app web (Flutter) vive en web/: es grande y se actualiza sola; no se guarda aquí.
+  if (url.pathname.indexOf(new URL('./web/', self.location).pathname) === 0) return;
   e.respondWith(
     fetch(req).then(function (res) {
       if (res.ok) {
