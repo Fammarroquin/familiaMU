@@ -14726,7 +14726,7 @@ zf(a){var s=0,r=A.m(t.u),q,p,o,n,m,l,k,j
 var $async$zf=A.i(function(b,c){if(b===1)return A.j(c,r)
 for(;;)switch(s){case 0:k=A.add("POST",A.cT(u.x,0,null))
 k.t7()
-k.e=!1
+k.e=!0
 p=t.N
 k.soT(0,B.bA.l3(A.S(["imagenBase64",B.hl.glQ().bw(a),"nombreArchivo","evento_"+Date.now()+".jpg"],p,p),null))
 A.MF()
@@ -76573,7 +76573,7 @@ var $async$zm=A.i(function(a,b){if(a===1){p.push(b)
 s=q}for(;;)switch(s){case 0:q=3
 i=A.add("POST",A.cT(u.x,0,null))
 i.t7()
-i.e=!1
+i.e=!0
 h=t.N
 i.soT(0,B.bA.l3(A.S(["accion","espacio"],h,h),null))
 n=i
@@ -89088,7 +89088,7 @@ ayL(a,b,c){var s=0,r=A.m(t.N),q,p,o,n,m,l,k,j,i
 var $async$vu=A.i(function(d,e){if(d===1)return A.j(e,r)
 for(;;)switch(s){case 0:j=A.add("POST",A.cT(u.x,0,null))
 j.t7()
-j.e=!1
+j.e=!0
 n=t.N
 j.soT(0,B.bA.l3(A.S(["imagenBase64",B.hl.glQ().bw(a),"nombreArchivo",b,"mimeType",c,"carpetaId","1S3hM8HZOrNs8CookNB1yc1_x7attN1d1"],n,n),null))
 A.MF()
@@ -100165,7 +100165,7 @@ ayM(a){var s=0,r=A.m(t.u),q,p,o,n,m,l,k,j
 var $async$rQ=A.i(function(b,c){if(b===1)return A.j(c,r)
 for(;;)switch(s){case 0:k=A.add("POST",A.cT(u.x,0,null))
 k.t7()
-k.e=!1
+k.e=!0
 p=t.N
 k.soT(0,B.bA.l3(A.S(["imagenBase64",B.hl.glQ().bw(a),"nombreArchivo","memoria_"+Date.now()+".jpg","carpetaId","1PGdSaYJNxycKORVeRTaaaFRaxDZrWdLJ"],p,p),null))
 A.MF()
@@ -166456,9 +166456,8 @@ a6=A.cdc(b,a,e==null?a1.a(e):e)}else a6=A.clF(b,a)
 a5=b4.y
 a6.t7()
 a6.c=a5.length
-a5=b4.e
 a6.t7()
-a6.e=a5
+a6.e=!0
 a6.r.D(0,c)
 a5=b4.f
 a6.t7()
@@ -166639,9 +166638,8 @@ J.cG(f,c.a,c.b)}f=A.aY(f)
 f.toString
 A.f7(f)
 b2=l.signal
-b3=b8.e?"follow":"error"
 s=8
-return A.c(A.dU(a4.fetch(a9,{method:b8.a,headers:f,body:b0,credentials:"same-origin",redirect:b3,signal:b2}),t.m),$async$dV)
+return A.c(A.dU(a4.fetch(a9,{method:b8.a,headers:f,body:b0,credentials:"same-origin",redirect:"follow",signal:b2}),t.m),$async$dV)
 case 8:b=c0
 a=b.headers.get("content-length")
 a0=a!=null?A.hu(a,null):null
