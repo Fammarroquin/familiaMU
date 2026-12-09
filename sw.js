@@ -1,7 +1,7 @@
 // familiaMU — service worker.
 // Red primero (para que los cambios lleguen al instante) y caché solo como
 // respaldo sin conexión. Nunca guarda llamadas a Supabase ni a otros sitios.
-var CACHE = 'familiamu-v8';
+var CACHE = 'familiamu-v9';
 var BASICOS = [
   './',
   './index.html',
@@ -16,7 +16,8 @@ var BASICOS = [
   './assets/img/icon-192.png',
   './assets/img/icon-512.png',
   './assets/img/favicon.png',
-  './assets/img/icon-notas.png'
+  './assets/img/icon-notas.png',
+  './assets/img/icon-fotosia.png'
 ];
 
 self.addEventListener('install', function (e) {

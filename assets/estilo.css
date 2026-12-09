@@ -91,6 +91,9 @@ a.seccion:active { transform: scale(.99); }
 /* NotasApp: mismo diseño, con el verde de su ícono */
 .app-notas .boton { background: #00897B; }
 .app-notas:target { border-color: #00897B; box-shadow: 0 0 0 2px #00897B; }
+/* FotosIA MU: naranja de su ícono */
+.app-fotosia .boton { background: #E8710A; }
+.app-fotosia:target { border-color: #E8710A; box-shadow: 0 0 0 2px #E8710A; }
 
 /* ---------- Tiendita: barra superior ---------- */
 .top { background: linear-gradient(160deg, #E53935, var(--rojo2)); color: #fff; padding: 14px 0 16px; }
